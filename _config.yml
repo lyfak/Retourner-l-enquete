@@ -3,4 +3,12 @@ description: "Se protéger avec les méthodes de l'OSINT : guides et checklist d
 lang: fr
 theme: minima
 url: "https://lyfak.github.io"
-baseurl: "/retourner-l-enquete"
+baseurl: "/Retourner-l-enquete"   # même casse que le nom du dépôt : GitHub Pages distingue majuscules et minuscules
+header_pages:
+  - harcelement-que-faire.md
+  - checklist.md
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default   # le titre est déjà dans chaque page : évite le titre affiché deux fois
