@@ -20,4 +20,4 @@ En danger immédiat : **17**, ou **114** par SMS. Aide aux victimes : **116 006*
 
 ---
 
-*Aucun lien affilié, aucun traceur sur ce site. Une erreur ? Ouvrez une issue sur le dépôt.*
+*Aucun lien affilié, aucun traceur sur ce site. Une erreur ? [Ouvrez une issue sur le dépôt](https://github.com/lyfak/Retourner-l-enquete/issues).*
