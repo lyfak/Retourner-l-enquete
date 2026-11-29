@@ -16,7 +16,7 @@ En danger immédiat : **17**, ou **114** par SMS. Aide aux victimes : **116 006*
 ## Se protéger avant que ça arrive
 
 - **[La checklist de la série](checklist.md)** : toutes les actions, épisode par épisode.
-- La série vidéo : [lien de la playlist à ajouter].
+- **[La série vidéo, sur YouTube](https://www.youtube.com/playlist?list=PLCJSK3tzy3mM)** : neuf épisodes, à regarder dans l'ordre ou séparément.
 
 ---
 
