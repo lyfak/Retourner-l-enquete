@@ -48,7 +48,7 @@ Vous n'avez pas besoin de tout faire aujourd'hui. Mais faites-le **dans cet ordr
 6. [Main courante ou plainte](#6-main-courante-ou-plainte)
 7. [Se faire accompagner, et après](#7-se-faire-accompagner-et-après)
 
-Selon votre situation, lisez aussi : [la personne est un ou une (ex-)partenaire](#si-la-personne-est-un-ou-une-ex-partenaire); [vous êtes mineur](#si-vous-êtes-mineur); [on menace de publier des images intimes](#si-on-menace-de-publier-des-images-intimes-sextorsion); [des dizaines de comptes vous attaquent](#si-des-dizaines-de-comptes-vous-attaquent-raid); [on se fait passer pour vous](#si-on-se-fait-passer-pour-vous); [votre adresse a été publiée](#si-votre-adresse-a-été-publiée).
+Selon votre situation, lisez aussi : [la personne est un ou une (ex-)partenaire](#si-la-personne-est-un-ou-une-ex-partenaire); [vous êtes mineur](#si-vous-êtes-mineur); [on menace de publier des images intimes](#si-on-menace-de-publier-des-images-intimes-sextorsion); [des dizaines de comptes vous attaquent](#si-des-dizaines-de-comptes-vous-attaquent-raid); [on se fait passer pour vous](#si-on-se-fait-passer-pour-vous); [votre adresse a été publiée](#si-votre-adresse-a-été-publiée); [on refuse votre plainte](#si-on-refuse-votre-plainte-ou-si-elle-navance-pas); [un policier ou un gendarme est le problème](#si-un-policier-ou-un-gendarme-est-le-problème).
 
 ---
 
@@ -57,6 +57,10 @@ Selon votre situation, lisez aussi : [la personne est un ou une (ex-)partenaire]
 - La personne est devant chez vous, vous suit, ou annonce quelque chose d'imminent : **appelez le 17**.
 - Vous avez peur de rester seul ce soir : allez chez une personne de confiance, ou faites-la venir.
 - **Prévenez quelqu'un** de ce qui se passe. Ne restez pas seul avec ça.
+
+> **Les signes d'un danger grave.** Menaces de mort, arme évoquée ou montrée, tentative d'étranglement (même « juste une fois »), violences qui s'aggravent ou se rapprochent, séparation récente ou annoncée, la personne sait où vous êtes. Dans ces cas, **n'attendez pas que la plainte suive son cours** : 17, mise à l'abri chez quelqu'un, et appel à une association spécialisée (116 006 ; 3919 pour les femmes) pour un plan de sécurité. Le juge peut délivrer une ordonnance de protection, et le procureur peut attribuer un téléphone grave danger (voir [ex-partenaire](#si-la-personne-est-un-ou-une-ex-partenaire)).
+>
+> En France, l'Inspection générale de la justice a étudié 88 homicides et tentatives d'homicide conjugaux : dans 41 % des cas, la victime s'était déjà signalée à la police ou à la gendarmerie, et la plupart de ces signalements étaient restés sans suite ([rapport, 2019](https://www.vie-publique.fr/rapport/271806-mission-sur-les-homicides-conjugaux-rapport-igj)). Si vous sentez que ce n'est pas pris au sérieux, **insistez, faites-vous accompagner, et protégez-vous sans attendre**.
 
 ## 2. Garder les preuves, avant tout le reste
 
@@ -157,12 +161,50 @@ Signaler ne remplace pas la plainte.
   - Selon les cas, une plainte par **visioconférence** est possible : [service-public.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/R77529). La plainte en ligne vise surtout les atteintes aux biens : pour un harcèlement, allez au commissariat, à la gendarmerie, ou écrivez au procureur. Démarches détaillées : [service-public.fr, cyberharcèlement](https://www.service-public.gouv.fr/particuliers/vosdroits/F32239).
   - **Votre adresse** : si vous ne voulez pas qu'elle figure dans la procédure, vous pouvez déclarer comme domicile l'adresse d'un tiers (votre avocat, une association d'aide aux victimes), avec son accord écrit (art. 10-2 du code de procédure pénale).
   - Apportez le **journal** et les **preuves**, sur papier et sur clé USB.
+  - Si vous le pouvez, **n'y allez pas seul** : une personne de confiance, une association ou un avocat peut vous accompagner.
+
+### Si on refuse votre plainte, ou si elle n'avance pas
+
+Ça arrive : on vous dit que « ce n'est rien », on vous propose seulement une main courante, on vous renvoie chez vous. **Le refus d'enregistrer une plainte n'est pas légal**, et ce n'est pas la fin de vos démarches.
+
+- **Notez tout** : date, heure, lieu, nom ou matricule de l'agent si possible, ce qui vous a été dit. Ajoutez-le au journal.
+- **Essayez ailleurs** : n'importe quel commissariat ou brigade de gendarmerie doit recevoir votre plainte.
+- **Écrivez directement au procureur de la République** du tribunal judiciaire de votre domicile ou du lieu des faits, en lettre recommandée avec accusé de réception : les faits, les dates, les preuves en copie. Gardez l'accusé de réception.
+- **Faites-vous aider** : le 116 006 et les associations ci-dessous connaissent ces situations et peuvent vous accompagner au commissariat.
+- **Plainte classée sans suite, ou sans réponse depuis 3 mois** : avec un avocat, vous pouvez déposer une **plainte avec constitution de partie civile** auprès du juge d'instruction, qui oblige à ouvrir une enquête. Le juge demande une somme (la consignation), fixée selon vos revenus ; l'aide juridictionnelle peut aider. [Justice.fr](https://www.justice.fr/fiche/plainte-constitution-partie-civile).
+- **Signalez le refus** au [Défenseur des droits](https://formulaire.defenseurdesdroits.fr/formulaire_saisine/) (gratuit, en ligne, par courrier sans timbre ou auprès d'un délégué près de chez vous). Il veille à la déontologie des forces de l'ordre.
+
+### Si un policier ou un gendarme est le problème
+
+Parce qu'il est l'auteur, qu'il est proche de l'auteur, ou parce que l'accueil a été humiliant ou menaçant.
+
+- **Portez plainte ailleurs** : en gendarmerie si c'est un policier, en commissariat si c'est un gendarme, ou **directement au procureur** par écrit.
+- **Signalez son comportement** : police nationale, [plateforme de l'IGPN](https://www.signalement-igpn.fsi.interieur.gouv.fr/) ; gendarmerie, [réclamation à l'IGGN](https://www.gendarmerie.interieur.gouv.fr/contact/reclamation-aupres-de-l-inspection-generale-de-la-gendarmerie-nationale-iggn) ; et le [Défenseur des droits](https://formulaire.defenseurdesdroits.fr/formulaire_saisine/). Un signalement n'est pas une plainte : faites les deux si les faits sont graves.
+- **Faites-vous accompagner par un avocat ou une association** dès le début, et gardez une copie de tout ce que vous envoyez.
+- Si l'auteur est votre (ex-)partenaire et travaille dans les forces de l'ordre, il peut avoir accès à des fichiers ou connaître les procédures : parlez-en dès le premier appel à l'association, pour construire le plan en conséquence.
 
 ## 7. Se faire accompagner, et après
 
 - **116 006** (France Victimes) : accompagnement gratuit, y compris pour la plainte, et orientation vers un soutien psychologique.
 - **Avocat** : consultations gratuites dans les points-justice et les permanences des barreaux ; l'**aide juridictionnelle** peut couvrir tout ou partie des frais selon vos revenus.
 - **La CNIL** ne traite pas le harcèlement (c'est du pénal), mais intervient si une entreprise refuse d'effacer vos données.
+
+**Des associations reconnues**, selon votre situation :
+
+| Association | Pour quoi |
+|---|---|
+| [France Victimes](https://www.france-victimes.fr) (116 006) | Toutes les victimes : écoute, accompagnement à la plainte, réseau d'associations locales. |
+| [e-Enfance](https://e-enfance.org) (3018) | Jeunes victimes de cyberharcèlement et leurs parents ; fait retirer des contenus auprès des plateformes. |
+| [Solidarité Femmes](https://www.solidaritefemmes.org) (3919) | Femmes victimes de violences, dont les violences conjugales. |
+| [CIDFF](https://fncidff.info) | Information juridique gratuite, dans les centres d'information sur les droits des femmes et des familles, partout en France. |
+| [Point de Contact](https://www.pointdecontact.net) | Signaler un contenu illicite en ligne (cyberharcèlement, images intimes diffusées) ; signaleur de confiance reconnu par l'Arcom. |
+| [Stop Fisha](https://stopfisha.org) | Cybersexisme, diffusion d'images intimes, comptes « fisha » : accompagnement des victimes. |
+| [Féministes contre le cyberharcèlement](https://vscyberh.org) | Cyberharcèlement sexiste : aide et orientation des victimes. |
+| [Echap](https://echap.eu.org) | Logiciels espions, traceurs, téléphone surveillé dans les violences conjugales ; guides techniques. |
+| [En avant toute(s)](https://enavanttoutes.fr) | Tchat pour les jeunes femmes et les personnes LGBTQIA+ victimes de violences dans le couple ou la famille. |
+| [SOS homophobie](https://www.sos-homophobie.org) | Victimes de LGBTIphobies, en ligne ou non : écoute anonyme par téléphone et tchat. |
+
+Le site officiel [arretonslesviolences.gouv.fr](https://arretonslesviolences.gouv.fr) recense aussi les associations près de chez vous.
 
 **Après :** continuez le journal quelques mois, refaites votre recherche sur vous-même tous les trois mois, et prenez soin de vous. Le harcèlement, même « seulement en ligne », a des effets réels.
 
@@ -229,6 +271,8 @@ Ce guide accompagne la série vidéo *Retourner l'enquête* (chaîne YouTube Le 
 - Code pénal, art. 222-17, 222-33-2-2, 223-1-1, 226-2-1, 226-4-1, 312-10 ; code de procédure pénale, art. 10-2 et 15-3 (l'ordonnance n° 2025-1091 du 19 novembre 2025 recodifie ce code : les numéros d'articles peuvent changer) ; code civil, art. 515-9 et suivants ([Légifrance](https://www.legifrance.gouv.fr)).
 - Visioplainte : [service-public.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/R77529) ; cyberharcèlement : [service-public.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F32239).
 - Alertes de traceurs : [Apple et Google, mai 2024](https://www.apple.com/newsroom/2024/05/apple-and-google-deliver-support-for-unwanted-tracking-alerts-in-ios-and-android/).
+- Homicides conjugaux : [Inspection générale de la justice, 2019 (vie-publique.fr)](https://www.vie-publique.fr/rapport/271806-mission-sur-les-homicides-conjugaux-rapport-igj).
+- Refus de plainte, IGPN, IGGN, Défenseur des droits : [justice.fr](https://www.justice.fr/fiche/litige-forces-ordre-organisme-prive-charge-securite) ; plainte avec constitution de partie civile : [justice.fr](https://www.justice.fr/fiche/plainte-constitution-partie-civile) (code de procédure pénale, art. 85).
 - Diffusion partielle Sirene : [INSEE](https://www.insee.fr/fr/information/7456564) ; occultation RCS, décret n° 2025-840 du 22 août 2025 : [Infogreffe](https://www.infogreffe.fr/occultation-de-l-adresse-du-dirigeant-au-RCS).
 - Listes rouge et anti-annuaire inversé : [CNIL](https://cnil.fr/fr/les-listes-dopposition).
 - [StopNCII.org](https://stopncii.org) ; [Take It Down](https://takeitdown.ncmec.org) ; [Coalition Against Stalkerware](https://stopstalkerware.org).
