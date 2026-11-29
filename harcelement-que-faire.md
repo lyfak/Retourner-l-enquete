@@ -261,7 +261,7 @@ C'est fréquent, et ça concerne tout le monde, quel que soit le genre ou l'orie
 
 ## Pour aller plus loin
 
-Ce guide accompagne la série vidéo *Retourner l'enquête* (chaîne YouTube Le Vrac de Lyfak), qui explique comment réduire ce qu'on peut trouver sur vous, **avant** que ça arrive : adresse, comptes, réseaux sociaux, téléphone, courtiers en données.
+Ce guide accompagne la série vidéo [*Retourner l'enquête*](https://www.youtube.com/playlist?list=PLCJSK3tzy3mM) (chaîne YouTube Le Vrac de Lyfak), qui explique comment réduire ce qu'on peut trouver sur vous, **avant** que ça arrive : adresse, comptes, réseaux sociaux, téléphone, courtiers en données.
 
 **Une erreur, un numéro qui a changé ?** Signalez-le dans les [issues du dépôt GitHub](https://github.com/lyfak/Retourner-l-enquete/issues). Ce guide est relu et mis à jour régulièrement.
 
